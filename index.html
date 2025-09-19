@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tuğçe & Tayfur — Davetiye</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="snap-container">
+    <!-- Page 1 -->
+    <section class="page hero" id="hero" style="background-image:url('assets/ahlar_koprusu.png')">
+      <div class="overlay"></div>
+      <div class="content">
+        <h1 class="title">Tuğçe <span class="amp">&amp;</span> Tayfur</h1>
+        <p class="subtitle">Bir ömür boyu sürecek mutluluğumuza ilk adımı atarken siz değerli dostlarımızı aramızda görmekten onur duyarız.</p>
+        <p class="hint">Detaylar için aşağı kaydırınız..</p>
+      </div>
+    </section>
+
+    <!-- Page 2 -->
+    <section class="page info" id="info">
+      <div class="info-card">
+        <h2>Düğün Bilgileri</h2>
+        <div class="info-list">
+          <p><strong>Adres:</strong><br/>Ezo Davet<br/>33, Denizköşkler, Dr. Sadık Ahmet Cd., 34315 Avcılar/İstanbul</p>
+          <p><strong>Tarih:</strong> 4 Ekim 2025 — Cumartesi</p>
+          <p><strong>Saat:</strong> 19:00 &nbsp; | &nbsp; <strong>Nikah:</strong> 19:15</p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://www.google.com/maps/place/Ezo+Davet/" target="_blank" rel="noreferrer">Yol Tarifi</a>
+        </div>
+        <div class="countdown" id="countdown">
+          <div class="count-item"><span id="d">0</span><small>gün</small></div>
+          <div class="count-item"><span id="h">0</span><small>saat</small></div>
+          <div class="count-item"><span id="m">0</span><small>dakika</small></div>
+          <div class="count-item"><span id="s">0</span><small>saniye</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 3 -->
+    <section class="page formpage" id="formpage" style="background-image:url('assets/ISTEME.jpg')">
+      <div class="overlay overlay-dark"></div>
+      <div class="form-card">
+        <h2>Katılım Bildirimi</h2>
+        <form id="rsvp-form">
+          <label>Adınız Soyadınız</label>
+          <input type="text" name="from_name" required />
+          <label>Katılımcı Sayısı</label>
+          <input type="number" name="guests" min="1" value="1" required />
+          <button type="submit" class="btn">Gönder</button>
+        </form>
+        <p id="form-msg" class="form-msg"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
